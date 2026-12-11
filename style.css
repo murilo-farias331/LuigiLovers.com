@@ -45,6 +45,7 @@ li
 	display: line;
 	padding: 10px;
 	margin: 0px;
+	background-color: #283618;
 }
 
 footer
@@ -63,4 +64,7 @@ ul
 	height: auto;
 	padding: 8px 0px;
 	margin: 0px;
+}
+hr {
+	display: none
 }
